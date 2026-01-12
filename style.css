@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+/* Foto */
+.photo {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: filter 0.3s;
+}
+
+.grayscale {
+  filter: grayscale(100%);
+}
+
+/* Wrapper per foto */
+.photo-wrapper {
+  position: relative;
+}
+
+/* Kuti transparente */
+.photo-info {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  font-size: 12px;
+  padding: 6px;
+  box-sizing: border-box;
+  border-radius: 0 0 8px 8px;
+}
+
+.photo-info a {
+  color: #ddd;
+  text-decoration: underline;
+  font-size: 11px;
+}
